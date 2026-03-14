@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Vipul Patil</title>
+    <meta name="description"
+        content="Portfolio of Vipul Patil - Software Engineer specializing in modern web technologies.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-blob"></div>
+
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">Vipul<span>Patil</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Open for Collaboration</span>
+                <h1>Hi, I'm <span class="highlight">Vipul Patil</span></h1>
+                <p class="subtitle">Crafting premium digital experiences with modern web technologies.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#contact" class="btn secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="profile_picture.png" alt="Vipul Patil Portrait">
+                </div>
+
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container grid-2">
+            <div class="about-content">
+                <h2 class="section-title">About Me</h2>
+                <p>I am a passionate Software Engineer based in San Francisco, dedicated to building high-performance,
+                    accessible, and visually stunning web applications. My journey in tech started with a curiosity for
+                    how things work on the internet, which evolved into a career of solving complex problems through
+                    elegant code.</p>
+
+                <div class="education-list">
+                    <h3>Education</h3>
+                    <div class="edu-item">
+                        <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="details">
+                            <h4>B.TECH.in Computer Science</h4>
+                            <p>SANDIP UNIVERSITY, 2023 - 2027</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card glass">
+                    <h3>15+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card glass">
+                    <h3>15+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-card glass">
+                    <h3>10+</h3>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title center">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category glass">
+                    <i class="fab fa-html5"></i>
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JS (ES6+), React, Vue</p>
+                </div>
+                <div class="skill-category glass">
+                    <i class="fas fa-server"></i>
+                    <h3>Backend</h3>
+                    <p>Node.js, Express, Python, PostgreSQL</p>
+                </div>
+                <div class="skill-category glass">
+                    <i class="fas fa-tools"></i>
+                    <h3>Tools</h3>
+                    <p>Git, Docker, AWS, Figma, Jest</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title center">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card glass">
+                    <div class="project-img">
+                        <img src="project_1.png" alt="Spotify-clone">
+                    </div>
+                    <div class="project-info">
+                        <h3>Spotify-clone</h3>
+                        <p>Design a landing web page with responsive design using HTML and CSS.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="https://github.com/Vipul734/Spotify-clone" class="project-link">View Repository <i
+                                class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-img">
+                        <img src="project_2.png" alt="Pulse Fitness App">
+                    </div>
+                    <div class="project-info">
+                        <h3>Pulse Fitness App</h3>
+                        <p>A mobile-first fitness tracking application with gamified features.</p>
+                        <div class="project-tags">
+                            <span>Vue</span>
+                            <span>Firebase</span>
+                            <span>SCSS</span>
+                        </div>
+                        <a href="#" class="project-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container contact-container glass">
+            <div class="contact-info">
+                <h2 class="section-title">Let's Connect</h2>
+                <p>Have a project in mind or just want to say hi? My inbox is always open.</p>
+                <div class="contact-methods">
+                    <div class="method">
+                        <i class="fas fa-envelope"></i>
+                        <span>vipulamale.07@gmail.com</span>
+                    </div>
+                    <div class="method">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>AT-jalgoan</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Vipul734"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/vipul-amale-7b6391312/"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn primary full-width shadow-glow">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Vipul Patil. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
